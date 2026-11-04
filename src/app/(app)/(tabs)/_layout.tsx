@@ -1,13 +1,9 @@
-import _AntDesign from '@expo/vector-icons/AntDesign.js';
-import { type IconProps } from '@expo/vector-icons/build/createIconSet.js';
+import AntDesign from '@expo/vector-icons/AntDesign';
 import { Tabs } from 'expo-router';
 import { fbs, useLocaleContext } from 'fbtee';
-import { FC, useTransition } from 'react';
+import { useTransition } from 'react';
 import { Pressable, Text, View } from 'react-native';
 import colors from '../../../ui/colors.ts';
-
-// Types in `@expo/vector-icons` do not currently work correctly in `"type": "module"` packages.
-const AntDesign = _AntDesign as unknown as FC<IconProps<string>>;
 
 export default function TabLayout() {
   const [, startTransition] = useTransition();

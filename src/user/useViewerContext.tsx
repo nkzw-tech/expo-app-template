@@ -1,5 +1,4 @@
 import createContextHook from '@nkzw/create-context-hook';
-import { useRouter } from 'expo-router';
 import { useCallback, useMemo, useState } from 'react';
 import { createMMKV } from 'react-native-mmkv';
 
@@ -12,8 +11,6 @@ type ViewerContext = Readonly<{
 }>;
 
 const [ViewerContext, useViewerContext] = createContextHook(() => {
-  const router = useRouter();
-
   const [viewerContext, setViewerContext] = useState<ViewerContext | null>(null);
 
   const user = viewerContext?.user;
@@ -28,19 +25,17 @@ const [ViewerContext, useViewerContext] = createContextHook(() => {
     [user?.id],
   );
 
-  const login = useCallback(async () => {
+  const login = useCallback(() => {
     // Implement your login logic here.
     setViewerContext({
       user: { id: '4' },
     });
-    router.replace('/');
-  }, [router]);
+  }, []);
 
-  const logout = useCallback(async () => {
+  const logout = useCallback(() => {
     // Implement your logout logic here.
     setViewerContext(null);
-    router.replace('/');
-  }, [router]);
+  }, []);
 
   const getLocalSetting = useCallback(
     (name: LocalSettingKey) => {

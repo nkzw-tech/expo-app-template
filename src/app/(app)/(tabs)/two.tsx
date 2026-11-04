@@ -1,5 +1,5 @@
 import { VStack } from '@nkzw/stack';
-import { Text } from 'react-native';
+import { Pressable, Text } from 'react-native';
 import useViewerContext from '../../../user/useViewerContext.tsx';
 
 export default function Two() {
@@ -7,9 +7,11 @@ export default function Two() {
 
   return (
     <VStack flex1 padding={16}>
-      <Text onPress={logout}>
-        <fbt desc="Two header title">Logout</fbt>
-      </Text>
+      <Pressable accessibilityRole="button" onPress={logout}>
+        <Text>
+          <fbt desc="Two header title">Logout</fbt>
+        </Text>
+      </Pressable>
     </VStack>
   );
 }

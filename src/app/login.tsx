@@ -1,22 +1,16 @@
-import { useRouter } from 'expo-router';
-import { useCallback } from 'react';
-import { Text, View } from 'react-native';
+import { Pressable, Text, View } from 'react-native';
 import useViewerContext from '../user/useViewerContext.tsx';
 
 export default function Login() {
-  const router = useRouter();
   const { login } = useViewerContext();
-
-  const onPress = useCallback(async () => {
-    await login();
-    router.replace('/');
-  }, [login, router]);
 
   return (
     <View className="flex-1 items-center justify-center p-4">
-      <Text className="w-full text-center text-lg" onPress={onPress}>
-        <fbt desc="Login button">Login</fbt>
-      </Text>
+      <Pressable accessibilityRole="button" onPress={login}>
+        <Text className="px-6 py-3 text-lg">
+          <fbt desc="Login button">Login</fbt>
+        </Text>
+      </Pressable>
     </View>
   );
 }

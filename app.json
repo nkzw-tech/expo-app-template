@@ -30,7 +30,6 @@
       ]
     ],
     "experiments": {
-      "reactCompiler": true,
       "buildCacheProvider": {
         "plugin": "expo-build-disk-cache"
       },

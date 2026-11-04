@@ -49,7 +49,7 @@ export default defineConfig({
     ],
     options: { typeAware: true, typeCheck: true },
   },
-  plugins: [fbtee(), (reactNative as unknown as () => PluginOption)(), react()],
+  plugins: [fbtee(), (reactNative as unknown as () => PluginOption)(), react({ compiler: true })],
   run: {
     tasks: {
       'test:all': {

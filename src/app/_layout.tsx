@@ -4,7 +4,7 @@ import { getLocales } from 'expo-localization';
 import { Slot } from 'expo-router';
 import { createLocaleContext } from 'fbtee';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
-import ja_JP from '../translations/ja_JP.json' with { type: 'json' };
+import catalogs from '../translations/catalogs.json' with { type: 'json' };
 import { ViewerContext } from '../user/useViewerContext.tsx';
 
 export const unstable_settings = {
@@ -13,13 +13,13 @@ export const unstable_settings = {
 
 const LocaleContext = createLocaleContext({
   availableLanguages: new Map([
-    ['en_US', 'English'],
-    ['ja_JP', '日本語 (Japanese)'],
+    ['en-US', 'English'],
+    ['ja-JP', '日本語 (Japanese)'],
   ] as const),
   clientLocales: getLocales().map(({ languageTag }) => languageTag),
   loadLocale: async (locale: string) => {
-    if (locale === 'ja_JP') {
-      return ja_JP.ja_JP;
+    if (locale === 'ja-JP') {
+      return catalogs['ja-JP'];
     }
     return {};
   },

@@ -29,7 +29,7 @@ export default function TabLayout() {
             <Pressable
               className="mr-2 rounded px-4 py-0"
               onPress={() =>
-                startTransition(() => setLocale(locale === 'ja_JP' ? 'en_US' : 'ja_JP'))
+                startTransition(() => setLocale(locale === 'ja-JP' ? 'en-US' : 'ja-JP'))
               }
             >
               {({ pressed }) => (
@@ -38,7 +38,7 @@ export default function TabLayout() {
                     opacity: pressed ? 0.5 : 1,
                   }}
                 >
-                  <Text>{locale.split('_')[0]}</Text>
+                  <Text>{locale.split('-')[0]}</Text>
                 </View>
               )}
             </Pressable>

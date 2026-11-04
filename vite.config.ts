@@ -1,7 +1,7 @@
 import nkzw from '@nkzw/oxlint-config';
 import fbtee from '@nkzw/vite-plugin-fbtee';
 import react from '@vitejs/plugin-react';
-import type { PluginOption } from 'vite';
+import type { PluginOption } from 'vite-plus';
 import { defineConfig } from 'vite-plus';
 import reactNative from 'vitest-react-native';
 
@@ -13,7 +13,6 @@ export default defineConfig({
     ignorePatterns: [
       '.enum_manifest.json',
       '.expo/',
-      '.source_strings.json',
       '.src_manifest.json',
       'android/',
       'coverage/',
@@ -22,6 +21,7 @@ export default defineConfig({
       'ios/',
       'patches/',
       'pnpm-lock.yaml',
+      'source_strings.json',
       'web-build/',
       'src/translations/',
       'src/uniwind-types.d.ts',
@@ -44,6 +44,7 @@ export default defineConfig({
       'ios/',
       'metro.config.cjs',
       'metro.transformer.cjs',
+      'src/fate/client.generated.ts',
       'vite.config.ts.timestamp-*',
       'web-build/',
     ],

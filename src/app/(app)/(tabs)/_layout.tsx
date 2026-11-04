@@ -54,6 +54,15 @@ export default function TabLayout() {
           title: String(fbs('Two', 'Two tab title')),
         }}
       />
+      <Tabs.Screen
+        name="fate"
+        options={{
+          tabBarIcon: ({ focused }) => (
+            <AntDesign color={focused ? colors.accent : colors.text} name="database" size={24} />
+          ),
+          title: 'Fate',
+        }}
+      />
     </Tabs>
   );
 }

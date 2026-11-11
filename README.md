@@ -18,7 +18,7 @@ Start here: [Create a new app using this template](https://github.com/new?templa
 
 ### Prerequisites
 
-Use Node.js 24.3 or later on the 24.x line, or Node.js 26, and [install Vite+](https://viteplus.dev/guide/). For a native development build, follow the [Expo environment setup](https://docs.expo.dev/get-started/set-up-your-environment/) for your platform.
+Use Node.js 24.11 or later on the 24.x line, or Node.js 26, and [install Vite+](https://viteplus.dev/guide/). For a native development build, follow the [Expo environment setup](https://docs.expo.dev/get-started/set-up-your-environment/) for your platform.
 
 ### Installing Dependencies
 

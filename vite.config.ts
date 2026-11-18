@@ -1,7 +1,6 @@
-import nkzw from '@nkzw/oxlint-config';
+import nkzw from '@nkzw/oxlint-config/with-sorting';
 import fbtee from '@nkzw/vite-plugin-fbtee';
 import react from '@vitejs/plugin-react';
-import type { PluginOption } from 'vite-plus';
 import { defineConfig } from 'vite-plus';
 import reactNative from 'vitest-react-native';
 
@@ -50,7 +49,7 @@ export default defineConfig({
     ],
     options: { typeAware: true, typeCheck: true },
   },
-  plugins: [fbtee(), (reactNative as unknown as () => PluginOption)(), react({ compiler: true })],
+  plugins: [fbtee(), reactNative(), react({ compiler: true })],
   run: {
     tasks: {
       'test:all': {

@@ -1,5 +1,5 @@
 import { ScrollViewStyleReset, useServerDocumentContext } from 'expo-router/html';
-import { type PropsWithChildren } from 'react';
+import type { PropsWithChildren } from 'react';
 
 // Expo Router renders this document on the server for web exports.
 export default function Root({ children }: PropsWithChildren) {

@@ -57,7 +57,7 @@
     "@nkzw/eslint-plugin": "^2.0.0",
     "@nkzw/eslint-plugin-fbtee": "^6.0.0",
     "@nkzw/fbtee-compiler": "6.0.0",
-    "@nkzw/oxlint-config": "^2.0.1",
+    "@nkzw/oxlint-config": "^3.0.0",
     "@nkzw/vite-plugin-fbtee": "6.0.0",
     "@react-native/metro-config": "0.88.1",
     "@tailwindcss/postcss": "^4.3.5",

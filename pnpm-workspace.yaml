@@ -3,8 +3,8 @@ onlyBuiltDependencies:
   - react-native-nitro-modules
   - unrs-resolver
 catalog:
-  vite: npm:@voidzero-dev/vite-plus-core@1.6.0
-  vite-plus: 1.6.0
+  vite: npm:@voidzero-dev/vite-plus-core@8.3.8000
+  vite-plus: 1.7.0
   vitest: 5.1.0
 overrides:
   vite@*: 'catalog:'
@@ -22,6 +22,7 @@ minimumReleaseAgeExclude:
   - '@expo/*'
   - '@nkzw/*'
   - '@oxlint/*'
+  - '@void/*'
   - '@voidzero-dev/*'
   - babel-preset-expo
   - expo
@@ -38,6 +39,7 @@ minimumReleaseAgeExclude:
   - react-fate
   - react-native-nitro-modules
   - vite-plus
+  - void
   - expo-dev-client@58.0.19
   - expo-dev-launcher@58.0.19
   - expo-dev-menu-interface@58.0.2
